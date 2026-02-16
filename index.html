@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>きんじょの本棚</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- トップページ -->
+  <div id="page-top" class="page">
+    <h1 class="app-title">きんじょの本棚</h1>
+
+    <button id="btn-location" class="btn-location">現在地を取得</button>
+
+    <div id="location-info" class="location-info">位置情報：未取得</div>
+
+    <div id="map"></div>
+
+    <ul id="bookshelf-list"></ul>
+  </div>
+
+  <!-- 詳細ページ -->
+  <div id="page-detail" class="page hidden">
+    <button id="btn-back" class="btn-back">← 戻る</button>
+
+    <h2 id="detail-name" class="detail-name"></h2>
+    <div id="detail-meta" class="detail-meta"></div>
+
+    <a id="detail-route" class="btn-route" href="#" target="_blank" rel="noopener">
+      Google Mapsでルート検索
+    </a>
+
+    <h3 class="book-list-title">おいてある本</h3>
+    <ul id="book-list" class="book-list"></ul>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/distance.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
